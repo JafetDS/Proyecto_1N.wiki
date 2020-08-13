@@ -12,7 +12,6 @@ dichas direcciones de colocan en una lista.
 Con estas direcciones es posible acceder a el o los archivo deseados mediante una funcion que toma dicha direccion para abrir el archivo en java y convertirlo en un String , después se convierte el String mediante un split en una lista enlazada para un manejo mas fácil de los datos.
 
 ##Árbol de palabras:
-
 Se guardan las palabras de las listas enlazadas generadas por el algoritmo que maneja los archivos y se va guardando la palabra en dicho nodo, cada vez que es repetida se guarda un objeto llamado "Clave" a una lista almacenada en el nodo, este objeto contiene La palabra, el valor (que es un numero generado a partir de una función que determina su valor),el nombre del archivo y la posición en el que se encuentra la palabra.
 
 ##Buscar archivo:
